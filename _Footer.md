@@ -1,0 +1,1 @@
+API for COVID-19 stats in India, sourced from **The Ministry of Health** and Family Welfare and separately from **unofficial sources**
