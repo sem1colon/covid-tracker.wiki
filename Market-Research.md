@@ -24,6 +24,7 @@ Charts & Analysis :
 * https://www.mohfw.gov.in/
 * https://news.google.com/covid19/map?hl=en-IN&gl=IN&ceid=IN:en
 * We can download map data from https://covid19.who.int/
+* https://www.ecdc.europa.eu/en/publications-data/download-todays-data-geographic-distribution-covid-19-cases-worldwide
 
 For better understanding of spread in pandemic we may require a chart.
 
