@@ -16,11 +16,19 @@ For User's Perspective, Readability is the primary concern.
 * Recoveries till date
 * Discharged today
 
-Charts : 
+Charts & Analysis : 
+
+* https://www.coronatracker.com/
+* https://www.worldometers.info/
+* https://www.coronatracker.com/analytics
+* https://www.mohfw.gov.in/
+* We can download map data from https://covid19.who.int/
+
 For better understanding of spread in pandemic we may require a chart.
 
 Recent news on Corona virus may help people who watch our site.
 Providing recent news, May be International , national or may be State we can implement this feature based on Search.
 
 Tips 
+
 We can provide health related suggestions provided by experts
