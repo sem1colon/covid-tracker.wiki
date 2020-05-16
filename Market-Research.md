@@ -22,6 +22,7 @@ Charts & Analysis :
 * https://www.worldometers.info/
 * https://www.coronatracker.com/analytics
 * https://www.mohfw.gov.in/
+* https://news.google.com/covid19/map?hl=en-IN&gl=IN&ceid=IN:en
 * We can download map data from https://covid19.who.int/
 
 For better understanding of spread in pandemic we may require a chart.
